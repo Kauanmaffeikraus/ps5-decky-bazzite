@@ -5,11 +5,11 @@
     {
       "id": "ps5-bazzite-bootloader",
       "name": "PS5 Bazzite Linux Loader",
-      "filename": "bazzite-bootc-loader-v3.6.elf",
-      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.6/bazzite-bootc-loader-v3.6.elf",
+      "filename": "bazzite-bootc-loader-v3.6.1.elf",
+      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.6.1/bazzite-bootc-loader-v3.6.1.elf",
       "description": "Bootloader kexec para carregar o kernel do Bazzite Deck no PS5",
-      "version": "v3.6",
-      "last_update": "2026-12-30",
+      "version": "v3.6.1",
+      "last_update": "2026-12-31",
       "category": "Loaders",
       "author": "VivaLaVent",
       "checksum": "ece2878e37949cb0c4a4f8b99efa83f5695429634e3e68d3830b98b587320bac"
